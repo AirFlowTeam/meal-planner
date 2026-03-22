@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(cmd.exe /c \"node --version && npm --version\")",
+      "Bash(cmd.exe /c \"node --version\")",
+      "Bash(cmd.exe /c \"npm --version\")",
+      "Bash(cmd.exe /c \"where node 2>nul && node -v && npm -v\")",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 8 npx ts-node -r tsconfig-paths/register server.ts)",
+      "Bash(curl -s http://localhost:4000/health)",
+      "Bash(curl -s -X POST http://localhost:4000/api/generate -H \"Content-Type: application/json\" -d '{\"\"\"\"caloriesPerDay\"\"\"\":2000,\"\"\"\"proteinPerDay\"\"\"\":150,\"\"\"\"fatPerDay\"\"\"\":70,\"\"\"\"carbsPerDay\"\"\"\":200,\"\"\"\"numberOfDays\"\"\"\":1,\"\"\"\"maxCookingTime\"\"\"\":30}')",
+      "Bash(curl -s -X POST https://openrouter.ai/api/v1/chat/completions -H \"Authorization: Bearer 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\" -H \"Content-Type: application/json\" -d '{\"\"model\"\":\"\"openai/gpt-4o-mini\"\",\"\"messages\"\":[{\"\"role\"\":\"\"user\"\",\"\"content\"\":\"\"Say hello\"\"}],\"\"max_tokens\"\":20}')",
+      "Bash(npx ts-node:*)",
+      "Bash(netstat -ano)",
+      "Read(//c/Users/79859/Desktop/meal-planner/backend/**)",
+      "Bash(xargs -I{} taskkill //PID {} //F)"
+    ]
+  }
+}
